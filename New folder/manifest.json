@@ -1,0 +1,21 @@
+{
+    "name": "My Points App",
+    "short_name": "MyPoints",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#4F46E5",
+    "theme_color": "#4F46E5",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/2956/2956116.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://cdn-icons-png.flaticon.com/512/2956/2956116.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
